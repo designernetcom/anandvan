@@ -1,0 +1,419 @@
+/*
+ * %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ *
+ * Template Name: Dialia - Registered Massage Therapy HTML Template   
+ * Template URI: https://thememarch.com/demo/html/dialia/
+ * Description: Dialia is a registered massage therapy HTML template which comes with the unique and clean design. It helps you to create a beautiful massage therapy HTML website. It's a fully responsive website template. It has also e-commerce support. E-commerce pages are included on this template.
+ * Author: Thememarch
+ * Author URI: https://thememarch.com
+ * Version: 2.0
+ *
+ * %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ */
+
+/* Privacy policy page */
+.privacy-page {
+  background: #f5fafc;
+  overflow-x: hidden;
+}
+
+.privacy-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 76px 0 82px;
+  background:
+    linear-gradient(110deg, rgba(0, 83, 132, 0.95), rgba(0, 117, 183, 0.82)),
+    url("../images/bg/breadcrumb-bg.jpg") center center / cover;
+}
+
+.privacy-hero::after {
+  position: absolute;
+  content: "";
+  width: 360px;
+  height: 360px;
+  right: -135px;
+  bottom: -210px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 50%;
+  box-shadow: 0 0 0 30px rgba(255, 255, 255, 0.06), 0 0 0 60px rgba(255, 255, 255, 0.04);
+}
+
+.privacy-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.privacy-hero-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #ffd27d;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.privacy-hero h1 {
+  max-width: 720px;
+  margin-bottom: 14px;
+  color: #ffffff;
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.privacy-hero p {
+  width: 100%;
+  max-width: 610px;
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.privacy-breadcrumb {
+  margin-top: 28px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 14px;
+}
+
+.privacy-breadcrumb a {
+  color: #ffffff;
+}
+
+.privacy-breadcrumb span {
+  margin: 0 9px;
+  color: #ffd27d;
+}
+
+.privacy-content-area {
+  padding: 90px 0 100px;
+}
+
+.privacy-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 50px;
+  align-items: start;
+}
+
+.privacy-sidebar {
+  position: sticky;
+  top: 30px;
+}
+
+.privacy-sidebar-card {
+  padding: 25px 24px;
+  border: 1px solid #e3edf1;
+  border-radius: 5px;
+  background: #ffffff;
+  box-shadow: 0 12px 38px rgba(24, 65, 82, 0.07);
+}
+
+.privacy-sidebar-card h5 {
+  margin-bottom: 17px;
+  color: #1c3d4a;
+  font-size: 17px;
+}
+
+.privacy-sidebar-card ul {
+  margin: 0;
+  padding: 0;
+}
+
+.privacy-sidebar-card li {
+  list-style: none;
+  border-top: 1px solid #edf2f4;
+}
+
+.privacy-sidebar-card li:first-child {
+  border-top: 0;
+}
+
+.privacy-sidebar-card a {
+  display: block;
+  padding: 8px 0;
+  color: #5f727a;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.privacy-sidebar-card a:hover {
+  color: #0075b7;
+}
+
+.privacy-sidebar-help {
+  margin-top: 18px;
+  padding: 21px 23px;
+  border-radius: 5px;
+  background: #0075b7;
+  color: #ffffff;
+}
+
+.privacy-sidebar-help p {
+  margin-bottom: 13px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.privacy-sidebar-help a {
+  color: #ffd27d;
+  font-weight: 600;
+}
+
+.privacy-document {
+  padding: 54px 58px 62px;
+  border: 1px solid #e3edf1;
+  border-radius: 5px;
+  background: #ffffff;
+  box-shadow: 0 16px 48px rgba(24, 65, 82, 0.08);
+}
+
+.privacy-document-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-bottom: 33px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid #e5eef1;
+}
+
+.privacy-document-meta-item {
+  position: relative;
+  padding-left: 16px;
+}
+
+.privacy-document-meta-item::before {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  width: 3px;
+  content: "";
+  border-radius: 3px;
+  background: #ffae27;
+}
+
+.privacy-document-meta-item span {
+  display: block;
+  margin-bottom: 2px;
+  color: #81949b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.privacy-document-meta-item strong {
+  color: #1c3d4a;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.privacy-intro {
+  margin-bottom: 36px;
+  padding: 24px 27px;
+  border-left: 4px solid #0075b7;
+  border-radius: 0 4px 4px 0;
+  background: #f0f8fb;
+}
+
+.privacy-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-document section {
+  scroll-margin-top: 30px;
+}
+
+.privacy-document section + section {
+  margin-top: 38px;
+  padding-top: 37px;
+  border-top: 1px solid #edf2f4;
+}
+
+.privacy-document h2 {
+  position: relative;
+  margin-bottom: 16px;
+  padding-left: 18px;
+  color: #1c3d4a;
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.privacy-document h2::before {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  width: 4px;
+  content: "";
+  border-radius: 4px;
+  background: #0075b7;
+}
+
+.privacy-document h3 {
+  margin: 21px 0 10px;
+  color: #244a58;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.privacy-document p,
+.privacy-document li {
+  color: #5b6d74;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.privacy-document p {
+  margin-bottom: 14px;
+}
+
+.privacy-document ul,
+.privacy-document ol {
+  margin: 8px 0 16px;
+  padding-left: 23px;
+}
+
+.privacy-document li {
+  margin-bottom: 6px;
+  padding-left: 5px;
+}
+
+.privacy-document ul li::marker {
+  color: #0075b7;
+}
+
+.privacy-document ol li::marker {
+  color: #0075b7;
+  font-weight: 700;
+}
+
+.privacy-document a {
+  color: #0075b7;
+  word-break: break-word;
+}
+
+.privacy-document a:hover {
+  color: #005a8d;
+}
+
+.privacy-contact-card {
+  margin-top: 22px;
+  padding: 25px 28px;
+  border: 1px solid #dcecf2;
+  border-radius: 4px;
+  background: #f7fbfc;
+}
+
+.privacy-contact-card p {
+  margin-bottom: 8px;
+}
+
+.privacy-contact-card p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-contact-card strong {
+  display: inline-block;
+  min-width: 90px;
+  color: #244a58;
+}
+
+.privacy-policy-note {
+  margin-top: 38px;
+  padding-top: 22px;
+  border-top: 1px solid #edf2f4;
+  color: #8a9aa0;
+  font-size: 13px;
+  font-style: italic;
+}
+
+@media only screen and (max-width: 991px) {
+  .privacy-layout {
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .privacy-document {
+    padding: 42px 40px 48px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .privacy-hero {
+    padding: 58px 0 62px;
+  }
+
+  .privacy-hero h1 {
+    font-size: 38px;
+  }
+
+  .privacy-content-area {
+    padding: 60px 0 70px;
+  }
+
+  .privacy-layout {
+    display: block;
+  }
+
+  .privacy-sidebar {
+    position: static;
+    margin-bottom: 25px;
+  }
+
+  .privacy-sidebar-card ul {
+    columns: 2;
+    column-gap: 25px;
+  }
+
+  .privacy-sidebar-card li {
+    break-inside: avoid;
+  }
+
+  .privacy-document {
+    padding: 34px 25px 40px;
+  }
+
+  .privacy-document p,
+  .privacy-document li {
+    font-size: 14px;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .privacy-hero h1 {
+    font-size: 32px;
+  }
+
+  .privacy-hero p {
+    font-size: 15px;
+  }
+
+  .privacy-sidebar-card ul {
+    columns: 1;
+  }
+
+  .privacy-document-meta {
+    display: block;
+  }
+
+  .privacy-document-meta-item + .privacy-document-meta-item {
+    margin-top: 15px;
+  }
+
+  .privacy-document h2 {
+    font-size: 21px;
+  }
+
+  .privacy-contact-card {
+    padding: 22px 20px;
+  }
+
+  .privacy-contact-card strong {
+    display: block;
+  }
+}
