@@ -14412,7 +14412,7 @@ button.tm-videobutton:hover span {
     padding: 80px 20px;
     overflow: hidden;
 
-    background-image: url('assets/images/g1.jpg');
+    background-image: url('../images/g1.jpg');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
