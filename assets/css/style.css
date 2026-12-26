@@ -7675,9 +7675,9 @@ button.tm-videobutton:hover span {
 }
 
 .alcohol-treatment-content h1 {
-    font-size: 38px;
+    font-size: clamp(38px, 5vw, 55px);
     line-height: 1.3;
-    font-weight: 700;
+    font-weight: 500;
     color: #000;
     margin-bottom: 22px;
 }
@@ -7795,9 +7795,9 @@ button.tm-videobutton:hover span {
 }
 
 .alcohol-info-heading h2 {
-    color: #263e2d;
+    color: #000;
     font-size: 38px;
-    font-weight: 700;
+    /* font-weight: 700; */
     line-height: 1.3;
     margin-bottom: 18px;
 }
@@ -8030,7 +8030,7 @@ button.tm-videobutton:hover span {
     font-size: 36px;
     line-height: 1.3;
     color: #000;
-    font-weight: 700;
+    /* font-weight: 700; */
     margin-bottom: 18px;
 }
 
@@ -8242,7 +8242,7 @@ button.tm-videobutton:hover span {
 
 .duration-content h2 {
     font-size: 34px;
-    font-weight: 700;
+    /* font-weight: 700; */
     line-height: 1.3;
     color: #000;
     margin-bottom: 22px;
@@ -8408,7 +8408,7 @@ button.tm-videobutton:hover span {
 .alcohol-care-heading h2 {
     font-size: 34px;
     line-height: 1.35;
-    font-weight: 700;
+    /* font-weight: 700; */
     color: #000;
     margin-bottom: 15px;
 }
@@ -9055,9 +9055,9 @@ button.tm-videobutton:hover span {
 
 .drug-treatment-content h1 {
     color: #000;
-    font-size: 38px;
+    font-size: clamp(38px, 5vw, 55px);
     line-height: 1.3;
-    font-weight: 700;
+    font-weight: 500;
     margin-bottom: 20px;
 }
 
@@ -9065,7 +9065,7 @@ button.tm-videobutton:hover span {
     color: #000;
     font-size: 25px;
     line-height: 1.4;
-    font-weight: 700;
+    /* font-weight: 700; */
     margin-bottom: 15px;
 }
 
@@ -9219,7 +9219,7 @@ button.tm-videobutton:hover span {
 .drug-section-heading h2 {
     color: #000;
     font-size: 32px;
-    font-weight: 700;
+    /* font-weight: 700; */
     line-height: 1.35;
     margin: 0;
 }
@@ -9424,7 +9424,7 @@ button.tm-videobutton:hover span {
 /* Mobile */
 @media (max-width: 767px) {
     .drug-recovery-process {
-        padding: 45px 0;
+        padding: 20px 0;
     }
 
     .drug-signs-section {
@@ -9545,7 +9545,7 @@ button.tm-videobutton:hover span {
 .mental-wellbeing-box h2 {
     color: #000;
     font-size: 34px;
-    font-weight: 700;
+    /* font-weight: 700; */
     line-height: 1.3;
     margin-bottom: 15px;
 }
@@ -9724,7 +9724,7 @@ button.tm-videobutton:hover span {
 .centre-heading h3 {
     color: #000;
     font-size: 29px;
-    font-weight: 700;
+    /* font-weight: 700; */
     line-height: 1.4;
     margin: 0;
 }
@@ -9976,7 +9976,7 @@ button.tm-videobutton:hover span {
 }
 
 .online-help-heading {
-    max-width: 750px;
+    /* max-width: 750px; */
     margin-bottom: 45px;
     animation: onlineFadeUp 0.8s ease both;
 }
@@ -9994,7 +9994,7 @@ button.tm-videobutton:hover span {
     color: #000;
     font-size: clamp(28px, 4vw, 42px);
     line-height: 1.2;
-    font-weight: 700;
+    /* font-weight: 700; */
     margin: 0;
 }
 
@@ -10286,7 +10286,7 @@ button.tm-videobutton:hover span {
     color: #000;
     font-size: clamp(28px, 4vw, 42px);
     line-height: 1.2;
-    font-weight: 700;
+    /* font-weight: 700; */
     margin: 0 0 18px;
 }
 
@@ -10437,7 +10437,7 @@ button.tm-videobutton:hover span {
 /* Mobile */
 @media (max-width: 575px) {
     .internet-treatment-section {
-        padding: 50px 0;
+        padding: 10px 0;
     }
 
     .internet-treatment-heading {
@@ -10510,7 +10510,7 @@ button.tm-videobutton:hover span {
     color: #000;
     font-size: clamp(28px, 4vw, 40px);
     line-height: 1.2;
-    font-weight: 700;
+    /* font-weight: 700; */
     margin: 0;
 }
 
@@ -10663,7 +10663,7 @@ button.tm-videobutton:hover span {
 .internet-team-title h2 {
     color: #fff;
     font-size: clamp(27px, 3.5vw, 36px);
-    font-weight: 700;
+    /* font-weight: 700; */
     margin: 0;
 }
 
@@ -10732,7 +10732,7 @@ button.tm-videobutton:hover span {
 .ready-talk-content h2 {
     color: #000;
     font-size: 30px;
-    font-weight: 700;
+    /* font-weight: 700; */
     margin: 0 0 10px;
 }
 
@@ -10927,8 +10927,8 @@ button.tm-videobutton:hover span {
   font-size: clamp(30px, 4vw, 45px);
   line-height: 1.2;
   margin: 0;
-  font-weight: 700;
-  color: #293c34;
+  /* font-weight: 700; */
+  color: #000;
 }
 
 .ah-decoration {
@@ -11287,7 +11287,7 @@ button.tm-videobutton:hover span {
 /* Mobile */
 @media (max-width: 540px) {
   .rehab-pathway {
-    padding: 50px 18px;
+    padding: 20px 18px;
   }
 
   .rp-heading {
@@ -11367,7 +11367,7 @@ button.tm-videobutton:hover span {
 
 .dr-heading h2 {
   font-size: clamp(34px, 4vw, 46px);
-  font-weight: 600;
+  /* font-weight: 600; */
   color: #304735;
   margin: 0 0 17px;
   line-height: 1.2;
@@ -11591,7 +11591,7 @@ button.tm-videobutton:hover span {
 
 .fc-heading h2 {
   font-size: clamp(40px, 5vw, 58px);
-  font-weight: 500;
+  /* font-weight: 500; */
   line-height: 1.15;
   margin: 0 0 22px;
   color: #000;
@@ -11789,7 +11789,7 @@ button.tm-videobutton:hover span {
 /* Mobile */
 @media (max-width: 540px) {
   .family-care {
-    padding: 48px 16px;
+    padding: 10px 16px;
   }
 
   .fc-top {
@@ -12238,7 +12238,7 @@ button.tm-videobutton:hover span {
   }
 
   .as-intro {
-    grid-template-columns: 1fr 0.75fr;
+    grid-template-columns: 1fr;
     gap: 25px;
   }
 
@@ -12263,7 +12263,7 @@ button.tm-videobutton:hover span {
 /* Mobile */
 @media (max-width: 540px) {
   .anandvan-story {
-    padding: 48px 16px;
+    padding: 28px 16px;
   }
 
   .as-header {
@@ -12364,10 +12364,10 @@ button.tm-videobutton:hover span {
 }
 
 .oa-heading h2 {
-    font-size: clamp(38px, 5vw, 60px);
+    font-size: clamp(38px, 5vw, 55px);
     line-height: 1.1;
     /* font-weight: 700; */
-    color: #193b2c;
+    color: #000;
     margin: 0;
 }
 
@@ -12428,7 +12428,7 @@ button.tm-videobutton:hover span {
 }
 
 .oa-body h3 {
-    color: #193b2c;
+    color: #000;
     font-size: 25px;
     line-height: 1.3;
     font-weight: 700;
@@ -12622,8 +12622,8 @@ button.tm-videobutton:hover span {
 
 .team-heading h2 {
     font-size: clamp(38px, 5vw, 55px);
-    color: #193b2c;
-    font-weight: 700;
+    color: #000;
+    /* font-weight: 700; */
     line-height: 1.1;
     margin: 0;
 }
@@ -12681,7 +12681,7 @@ button.tm-videobutton:hover span {
     left: 15px;
     font-size: 13px;
     font-weight: 700;
-    color: #193b2c;
+    color: #000;
     background: #fff;
     padding: 9px 15px;
 }
@@ -12742,7 +12742,7 @@ button.tm-videobutton:hover span {
 .team-member h3 {
     font-size: 19px;
     font-weight: 700;
-    color: #193b2c;
+    color: #000;
     margin: 0 0 7px;
     transition: color .3s ease;
 }
@@ -12785,7 +12785,7 @@ button.tm-videobutton:hover span {
 }
 
 .committee-block h3 {
-    color: #193b2c;
+    color: #000;
     font-size: 20px;
     font-weight: 700;
     margin: 13px 0 12px;
@@ -13012,7 +13012,7 @@ button.tm-videobutton:hover span {
 .routine-heading h3 {
     font-size: 32px;
     font-weight: 700;
-    color: #193b2c;
+    color: #000;
     margin: 0;
 }
 
@@ -13083,7 +13083,7 @@ button.tm-videobutton:hover span {
 }
 
 .routine-table tbody tr:hover td {
-    color: #193b2c;
+    color: #000;
 }
 
 /* TABLE SCROLLBAR */
@@ -13997,8 +13997,8 @@ button.tm-videobutton:hover span {
 
 .av-contact-heading h2 {
     color: #000;
-    font-size: 38px;
-    font-weight: 700;
+    font-size: 45px;
+    /* font-weight: 700; */
     line-height: 1.3;
     margin: 0 0 15px;
 }
@@ -14391,3 +14391,853 @@ button.tm-videobutton:hover span {
         font-size: 16px;
     }
 }
+
+
+
+
+
+
+
+/* =================================
+   ABOUT PAGE BANNER
+================================= */
+
+.av-about-banner {
+    position: relative;
+    width: 100%;
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    overflow: hidden;
+
+    background-image: url('/assets/images/g1.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Background Overlay */
+
+.av-about-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(17, 48, 28, 0.88),
+        rgba(24, 65, 36, 0.65),
+        rgba(20, 45, 28, 0.35)
+    );
+}
+
+/* Banner Content */
+
+.av-about-banner-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+}
+
+.av-about-subtitle {
+    display: inline-block;
+    color: #d6e8bb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.av-about-banner-content h1 {
+    color: #ffffff;
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+}
+
+/* Decorative Divider */
+
+.av-about-divider {
+    width: 65px;
+    height: 3px;
+    background: #a5c879;
+    margin: 22px auto;
+    border-radius: 5px;
+}
+
+.av-about-banner-content p {
+    max-width: 620px;
+    margin: 0 auto 25px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Breadcrumb */
+
+.av-about-breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    font-size: 14px;
+    color: #d6e8bb;
+}
+
+.av-about-breadcrumb a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.av-about-breadcrumb a:hover {
+    color: #b5d88d;
+}
+
+.av-about-breadcrumb span:last-child {
+    color: #d6e8bb;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 991px) {
+
+    .av-about-banner {
+        min-height: 360px;
+        padding: 70px 20px;
+    }
+
+    .av-about-banner-content h1 {
+        font-size: 46px;
+    }
+
+    .av-about-banner-content p {
+        font-size: 15px;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 767px) {
+
+    .av-about-banner {
+        min-height: 320px;
+        padding: 60px 18px;
+        background-position: center;
+    }
+
+    .av-about-subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .av-about-banner-content h1 {
+        font-size: 38px;
+    }
+
+    .av-about-divider {
+        margin: 17px auto;
+    }
+
+    .av-about-banner-content p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+    .av-about-breadcrumb {
+        font-size: 13px;
+        gap: 10px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+
+    .av-about-banner {
+        min-height: 280px;
+        padding: 50px 15px;
+    }
+
+    .av-about-subtitle {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    .av-about-banner-content h1 {
+        font-size: 32px;
+    }
+
+    .av-about-banner-content p {
+        font-size: 13px;
+    }
+}
+
+
+
+
+
+.aa-highlight-stats {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    width: 100%;
+    padding: 10px 20px;
+    background: #e51481;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.aa-highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex: 1;
+}
+
+.aa-highlight-icon {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 10px;
+}
+
+.aa-highlight-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+.aa-highlight-content strong {
+    display: block;
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+.aa-highlight-content span {
+    display: block;
+    color: #e0eadf;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.aa-highlight-separator {
+    width: 1px;
+    height: 55px;
+    background: rgba(255,255,255,0.3);
+}
+
+/* Tablet */
+@media(max-width: 767px) {
+    .aa-highlight-stats {
+        padding: 22px 16px;
+        gap: 12px;
+    }
+
+    .aa-highlight-item {
+        gap: 10px;
+    }
+
+    .aa-highlight-icon {
+        width: 43px;
+        height: 43px;
+    }
+
+    .aa-highlight-icon svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    .aa-highlight-content strong {
+        font-size: 22px;
+    }
+
+    .aa-highlight-content span {
+        font-size: 11px;
+    }
+}
+
+/* Small Mobile */
+@media(max-width: 380px) {
+    .aa-highlight-stats {
+        padding: 18px 10px;
+        gap: 8px;
+    }
+
+    .aa-highlight-item {
+        gap: 7px;
+    }
+
+    .aa-highlight-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .aa-highlight-icon svg {
+        width: 21px;
+        height: 21px;
+    }
+
+    .aa-highlight-content strong {
+        font-size: 18px;
+    }
+
+    .aa-highlight-content span {
+        font-size: 10px;
+    }
+}
+
+
+
+
+
+
+/* =====================================
+   ANANDVAN GALLERY SECTION
+===================================== */
+
+.anandvan-gallery-section {
+    width: 100%;
+    padding: 50px 0;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.anandvan-gallery-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Gallery Heading */
+
+.anandvan-gallery-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.anandvan-gallery-heading h2 {
+    color: #ea1389;
+    font-size: clamp(38px, 5vw, 55px);
+    /* font-weight: 700; */
+    line-height: 1.3;
+    margin: 0 0 12px;
+}
+
+.anandvan-gallery-heading p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Gallery Grid */
+
+.anandvan-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+/* Gallery Items */
+
+.anandvan-gallery-item {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #edf1ed;
+}
+
+/* Remove Different Image Sizes */
+
+.anandvan-gallery-item.gallery-tall,
+.anandvan-gallery-item.gallery-wide {
+    grid-column: auto;
+    grid-row: auto;
+}
+
+/* Gallery Links */
+
+.anandvan-gallery-link {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Gallery Images */
+
+.anandvan-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+/* Image Hover Effect */
+
+.anandvan-gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* Image Overlay */
+
+.anandvan-gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(24, 67, 42, 0.45);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease;
+}
+
+.anandvan-gallery-item:hover .anandvan-gallery-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Zoom Icon */
+
+.anandvan-gallery-overlay i {
+    color: #ffffff;
+    font-size: 28px;
+    transform: scale(0.7);
+    transition: transform 0.4s ease;
+}
+
+.anandvan-gallery-item:hover .anandvan-gallery-overlay i {
+    transform: scale(1);
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+/* Large Tablets */
+
+@media (max-width: 1199px) {
+    .anandvan-gallery-container {
+        max-width: 960px;
+    }
+
+    .anandvan-gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .anandvan-gallery-item {
+        height: 230px;
+    }
+}
+
+/* Tablets */
+
+@media (max-width: 767px) {
+    .anandvan-gallery-section {
+        padding: 60px 0;
+    }
+
+    .anandvan-gallery-container {
+        padding: 0 16px;
+    }
+
+    .anandvan-gallery-heading {
+        margin-bottom: 30px;
+    }
+
+    .anandvan-gallery-heading h2 {
+        font-size: 30px;
+    }
+
+    .anandvan-gallery-heading p {
+        font-size: 15px;
+    }
+
+    .anandvan-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .anandvan-gallery-item {
+        height: 190px;
+    }
+}
+
+/* Small Mobile Devices */
+
+@media (max-width: 480px) {
+    .anandvan-gallery-section {
+        padding: 45px 0;
+    }
+
+    .anandvan-gallery-heading h2 {
+        font-size: 26px;
+    }
+
+    .anandvan-gallery-heading p {
+        font-size: 14px;
+    }
+
+    .anandvan-gallery-grid {
+        gap: 10px;
+    }
+
+    .anandvan-gallery-item {
+        height: 155px;
+        border-radius: 7px;
+    }
+
+    .anandvan-gallery-overlay i {
+        font-size: 23px;
+    }
+}
+
+/* Extra Small Mobile Devices */
+
+@media (max-width: 360px) {
+    .anandvan-gallery-item {
+        height: 135px;
+    }
+
+    .anandvan-gallery-grid {
+        gap: 8px;
+    }
+}
+
+
+
+
+
+
+/* =========================================
+   ANANDVAN STICKY SOCIAL MEDIA ICONS
+========================================= */
+
+.av-sticky-social {
+    position: fixed;
+    top: 62%;
+    right: 0;
+    transform: translateY(-50%);
+    z-index: 99999;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+/* Common Icon Styling */
+
+.av-social-icon {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    border-radius: 8px 0 0 8px;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+
+    transition: all 0.3s ease;
+}
+
+.av-social-icon svg {
+    width: 23px;
+    height: 23px;
+    display: block;
+    flex-shrink: 0;
+    color: #fff;
+}
+
+/* Phone */
+
+.av-phone {
+    background: #02a9e5;
+    color: #ffffff;
+}
+
+/* Instagram */
+
+.av-instagram {
+    background: linear-gradient(
+        45deg,
+        #FEDA75 0%,
+        #FA7E1E 25%,
+        #D62976 50%,
+        #962FBF 75%,
+        #4F5BD5 100%
+    );
+    color: #ffffff;
+}
+
+/* Facebook */
+
+.av-facebook {
+    background: #1877F2;
+    color: #ffffff;
+}
+
+/* WhatsApp */
+
+.av-whatsapp {
+    background: #00e957;
+    color: #ffffff;
+}
+
+/* Google Reviews */
+
+.av-google-review {
+    background: #ffffff;
+    color: #4285F4;
+}
+
+/* Hover Effect */
+
+.av-social-icon:hover {
+    width: 55px;
+    transform: translateX(-5px);
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .av-sticky-social {
+        gap: 6px;
+    }
+
+    .av-social-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 7px 0 0 7px;
+    }
+
+    .av-social-icon svg {
+        width: 21px;
+        height: 21px;
+    }
+
+    .av-social-icon:hover {
+        width: 44px;
+        transform: translateX(-3px);
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .av-sticky-social {
+        right: 0;
+        gap: 6px;
+    }
+
+    .av-social-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 6px 0 0 6px;
+    }
+
+    .av-social-icon svg {
+        width: 19px;
+        height: 19px;
+    }
+
+    .av-social-icon:hover {
+        width: 40px;
+        transform: translateX(-3px);
+    }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .av-sticky-social {
+        gap: 5px;
+    }
+
+    .av-social-icon {
+        width: 33px;
+        height: 33px;
+    }
+
+    .av-social-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+
+
+
+
+/* ==========================================
+   CONTACT INFORMATION SECTION
+========================================== */
+
+.av-contact-info {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    gap: 25px;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   GOOGLE MAP CONTAINER
+========================================== */
+
+.av-contact-image.av-contact-map {
+    display: block !important;
+    position: relative !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+
+    height: 380px !important;
+    min-height: 380px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+    border-radius: 14px;
+    background: #eeeeee;
+    box-sizing: border-box !important;
+    line-height: normal !important;
+}
+
+/* Google Map Iframe */
+
+.av-contact-image.av-contact-map iframe {
+    display: block !important;
+    position: absolute !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    min-width: 100% !important;
+    min-height: 100% !important;
+
+    max-width: none !important;
+    max-height: none !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* ==========================================
+   CONTACT DETAILS
+========================================== */
+
+.av-contact-details {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 991px) {
+
+    .av-contact-info {
+        gap: 22px;
+    }
+
+    .av-contact-image.av-contact-map {
+        height: 350px !important;
+        min-height: 350px !important;
+    }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+
+    .av-contact-info {
+        width: 100% !important;
+        gap: 20px;
+    }
+
+    .av-contact-image.av-contact-map {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 320px !important;
+        min-height: 320px !important;
+        border-radius: 10px;
+    }
+
+    .av-contact-image.av-contact-map iframe {
+        width: 100% !important;
+        height: 100% !important;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .av-contact-image.av-contact-map {
+        height: 300px !important;
+        min-height: 300px !important;
+    }
+}
+
+
