@@ -13842,7 +13842,7 @@ button.tm-videobutton:hover span {
     justify-content: center;
     overflow: hidden;
     background:
-        url('/assets/images/vyasan-mukti-contact-banner.png') center center / cover no-repeat;
+        url('../images/vyasan-mukti-contact-banner.png') center center / cover no-repeat;
     padding: 80px 20px;
 }
 
